@@ -46,6 +46,8 @@
             role="list"
           >
             {% for link in block_settings.menu.links %}
+        {{% if link.type == 'collection_link' or link.url contains '/collections' %}}{{% continue %}}{{% endif %}}
+              {{% if link.type == 'collection_link' or link.url contains '/collections' %}}{{% continue %}}{{% endif %}}
               <li>
                 <a
                   href="{{ link.url }}"
@@ -94,6 +96,7 @@
 
     {% capture children %}
       {% for link in block_settings.menu.links %}
+        {{% if link.type == 'collection_link' or link.url contains '/collections' %}}{{% continue %}}{{% endif %}}
         <li
           class="menu-list__list-item"
           on:blur="/deactivate"
