@@ -6,7 +6,8 @@
  * or related systems. Please exercise caution as any changes
  * made to this file may be overwritten.
  * ------------------------------------------------------------
- */{
+ */
+{
   "sections": {
     "hero_jVaWmY": {
       "type": "hero",
@@ -984,8 +985,130 @@
         "padding-block-end": 80,
         "show_rating_summary": false
       },
-      "blocks": {},
-      "block_order": []
+      "blocks": {
+        "review_00": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Survived week one — My son has crashed this into every wall, doorframe and the fence. The cage takes it all and it just flies again. Worth it for that alone.",
+            "author": "Oliver Bennett",
+            "verified": true
+          }
+        },
+        "review_01": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "The 360 flip is the star — Takes off with one button, and the flip button is the first thing my daughter shows everyone. Simple to fly.",
+            "author": "Charlotte Hughes",
+            "verified": true
+          }
+        },
+        "review_02": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Great birthday present — Bought for my 7 year old's birthday. Hand launch is genius - you just toss it and it's up.",
+            "author": "George Whitaker",
+            "verified": true
+          }
+        },
+        "review_03": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Two kids, two drones — Blue for one, red for the other. They fly at the same time and race round the garden. Peace at last.",
+            "author": "Amelia Fletcher",
+            "verified": true
+          }
+        },
+        "review_04": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Evening lights look brilliant — The LED lighting makes dusk flights look like a mini stadium. The kids won't come in until it's properly dark.",
+            "author": "Harry Lawson",
+            "verified": true
+          }
+        },
+        "review_05": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Fingers stay safe — All the propellers are inside the ball, so I don't worry when the little one grabs at it mid-flight.",
+            "author": "Isla Thornton",
+            "verified": true
+          }
+        },
+        "review_06": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Kick it like a football — Half the fun is kicking it across the lawn and it takes off again. The cage is proper sturdy.",
+            "author": "Thomas Ashford",
+            "verified": true
+          }
+        },
+        "review_07": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Easy for a first drone — Altitude hold means it just hovers while they figure the sticks out. My 6 year old got the hang of it in ten minutes.",
+            "author": "Emily Rowntree",
+            "verified": true
+          }
+        },
+        "review_08": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Garden favourite — Every dry afternoon they're out there with it. One-button takeoff means even my 5 year old starts it herself.",
+            "author": "Lucy Ellwood",
+            "verified": true
+          }
+        },
+        "review_09": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 5,
+            "text": "Solid little flyer — Crashed it dozens of times on the first day and not a scratch on the props. The cage does its job.",
+            "author": "Edward Collingwood",
+            "verified": true
+          }
+        },
+        "review_10": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 4,
+            "text": "Battery could last longer — Flies lovely but the battery runs out sooner than the kids would like. We charge it over lunch and they're back out.",
+            "author": "Jack Pemberton",
+            "verified": true
+          }
+        },
+        "review_11": {
+          "type": "customer_review",
+          "settings": {
+            "rating": 4,
+            "text": "Fine indoors — Bumps walls and furniture and carries on flying. Our skirting board has a couple of scuffs but the drone is fine.",
+            "author": "William Hartley",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "review_00",
+        "review_01",
+        "review_02",
+        "review_03",
+        "review_04",
+        "review_05",
+        "review_06",
+        "review_07",
+        "review_08",
+        "review_09",
+        "review_10",
+        "review_11"
+      ]
     },
     "cage_story": {
       "type": "media-with-content",
