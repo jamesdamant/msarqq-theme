@@ -15,7 +15,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<h1>Page not found</h1>",
+            "text": "<h1>We can’t find that page</h1>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -39,7 +39,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p>The link may be incorrect, or the page has been removed. </p>",
+            "text": "<p>Even the best walks take a wrong turn. The link may be out of date, or the page has moved on.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -63,8 +63,8 @@
           "type": "button",
           "name": "t:names.button",
           "settings": {
-            "label": "Continue shopping",
-            "link": "shopify://collections/all",
+            "label": "Shop the Collection",
+            "link": "shopify://collections/rope-collection",
             "open_in_new_tab": false,
             "style_class": "button",
             "width": "fit-content",
@@ -130,7 +130,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Discover something new</p>",
+                "text": "<p>From the Rope Collection</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -243,7 +243,7 @@
       },
       "name": "t:names.product_list",
       "settings": {
-        "collection": "all",
+        "collection": "rope-collection",
         "layout_type": "grid",
         "carousel_on_mobile": false,
         "max_products": 4,

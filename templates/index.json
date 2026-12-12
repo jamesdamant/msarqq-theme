@@ -128,7 +128,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>{{ closest.collection.title }}</h3>",
+                "text": "<h2>{{ closest.collection.title }}</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -207,7 +207,7 @@
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
-                "type_preset": "h5",
+                "type_preset": "rte",
                 "font": "var(--font-body--family)",
                 "font_size": "1rem",
                 "line_height": "normal",
@@ -256,7 +256,7 @@
       },
       "name": "t:names.product_list",
       "settings": {
-        "collection": "all",
+        "collection": "rope-collection",
         "layout_type": "carousel",
         "carousel_on_mobile": true,
         "max_products": 8,
@@ -320,7 +320,7 @@
                 "feature_materials_heading": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>Heritage materials.</h3>",
+                    "text": "<h3>Heritage materials</h3>",
                     "type_preset": "h4",
                     "width": "100%",
                     "max_width": "normal",
@@ -383,7 +383,7 @@
                 "feature_london_heading": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>Named after London.</h3>",
+                    "text": "<h3>Named after London</h3>",
                     "type_preset": "h4",
                     "width": "100%",
                     "max_width": "normal",
@@ -446,7 +446,7 @@
                 "feature_everyday_heading": {
                   "type": "text",
                   "settings": {
-                    "text": "<h3>Built for every day.</h3>",
+                    "text": "<h3>Built for every day</h3>",
                     "type_preset": "h4",
                     "width": "100%",
                     "max_width": "normal",
@@ -501,7 +501,7 @@
             "colour_eyebrow": {
               "type": "text",
               "settings": {
-                "text": "<p>The Rope Collection</p>",
+                "text": "<p>Four colours, one city</p>",
                 "type_preset": "h6",
                 "width": "100%",
                 "max_width": "normal",
@@ -574,7 +574,7 @@
         "colour_header"
       ],
       "settings": {
-        "collection_list": [],
+        "collection_list": ["chelsea-blush", "portland-stone", "thames-grey", "hyde-park-green"],
         "layout_type": "grid",
         "carousel_on_mobile": false,
         "columns": 4,
@@ -673,7 +673,7 @@
         "marquee_places": {
           "type": "text",
           "settings": {
-            "text": "<p>Chelsea · Portland · Thames · Hyde Park · Marylebone · Mayfair</p>",
+            "text": "<p>Chelsea · Kensington · Hyde Park · Regent’s Canal · Marylebone · Mayfair · Notting Hill · Covent Garden</p>",
             "type_preset": "custom",
             "font": "var(--font-heading--family)",
             "font_size": "2rem",
@@ -763,9 +763,9 @@
   },
   "order": [
     "hero_jVaWmY",
+    "product_list_fa6P9H",
     "features",
     "shop_by_colour",
-    "product_list_fa6P9H",
     "matching_set",
     "london_marquee",
     "story_teaser"

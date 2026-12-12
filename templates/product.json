@@ -441,7 +441,7 @@
           "type": "text",
           "name": "t:names.header",
           "settings": {
-            "text": "<h3>Complete the set</h3>",
+            "text": "<h2>Complete the set</h2>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
