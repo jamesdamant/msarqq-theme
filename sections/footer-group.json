@@ -52,7 +52,7 @@
             "text_LWt8Pz": {
               "type": "text",
               "settings": {
-                "text": "<h2>Join our email list</h2>",
+                "text": "<h2>Join the squad.</h2>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
@@ -76,7 +76,7 @@
             "text_f9CFLH": {
               "type": "text",
               "settings": {
-                "text": "<p>Get exclusive deals and early access to new products.</p>",
+                "text": "<p>New drones, flying tips and launch news, straight to your inbox.</p>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
@@ -114,7 +114,7 @@
             "border_width": 1,
             "border_radius": 100,
             "input_background_color": "{{ settings.color_palette.background }}",
-            "input_text_color": "{{ settings.color_palette.color1 }}",
+            "input_text_color": "{{ settings.color_palette.foreground }}",
             "input_border_color": "{{ settings.color_palette.color2 }}",
             "input_type_preset": "paragraph",
             "style_class": "button-unstyled",
@@ -128,9 +128,56 @@
             "padding-inline-end": 0
           },
           "blocks": {}
+        },
+        "about_us": {
+          "type": "group",
+          "name": "About us",
+          "settings": {
+            "content_direction": "column",
+            "gap": 12
+          },
+          "blocks": {
+            "about_us_heading": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>About us</h2>",
+                "width": "100%",
+                "type_preset": "h4"
+              },
+              "blocks": {}
+            },
+            "about_us_text": {
+              "type": "text",
+              "settings": {
+                "text": "<p>KickFlight makes flying simple enough for a first go and tough enough for what happens next.</p>",
+                "width": "100%",
+                "type_preset": "rte",
+                "max_width": "narrow"
+              },
+              "blocks": {}
+            },
+            "payment_icons_footer": {
+              "type": "payment-icons",
+              "settings": {
+                "horizontal_alignment": "flex-start",
+                "gap": 8,
+                "padding-block-start": 8,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "about_us_heading",
+            "about_us_text",
+            "payment_icons_footer"
+          ]
         }
       },
       "block_order": [
+        "about_us",
         "group_H6VpwJ",
         "email_signup_crihX7"
       ],
@@ -138,9 +185,9 @@
       "settings": {
         "section_width": "page-width",
         "gap": 20,
-        "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 30,
-        "padding-block-end": 30
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "padding-block-start": 56,
+        "padding-block-end": 56
       }
     },
     "footer_utilities_jLGE8U": {
@@ -162,31 +209,19 @@
             "case": "none"
           },
           "blocks": {}
-        },
-        "social_links_Ew63Kq": {
-          "type": "social-links",
-          "settings": {
-            "facebook_url": "https://www.facebook.com/",
-            "instagram_url": "https://www.instagram.com/",
-            "youtube_url": "https://www.youtube.com/",
-            "tiktok_url": "https://www.tiktok.com/",
-            "twitter_url": "https://x.com/"
-          },
-          "blocks": {}
         }
       },
       "block_order": [
         "footer_copyright_jweRK8",
-        "footer_policy_list_VCdnpa",
-        "social_links_Ew63Kq"
+        "footer_policy_list_VCdnpa"
       ],
       "name": "t:names.utilities",
       "settings": {
         "section_width": "page-width",
         "gap": 24,
         "divider_thickness": 1,
-        "divider_color": "{{ settings.color_palette.color2 }}",
-        "background_color": "{{ settings.color_palette.background }}",
+        "divider_color": "{{ settings.color_palette.foreground }}",
+        "background_color": "{{ settings.color_palette.color2 }}",
         "padding-block-start": 20,
         "padding-block-end": 48
       }

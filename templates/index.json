@@ -11,142 +11,187 @@
     "hero_jVaWmY": {
       "type": "hero",
       "blocks": {
-        "text_003": {
-          "type": "text",
-          "name": "Eyebrow",
+        "hero_copy": {
+          "type": "group",
+          "name": "Hero copy",
           "settings": {
-            "text": "<p>Flying soccer ball drone · Blue or red</p>",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-accent--family)",
-            "font_size": "0.75rem",
-            "line_height": "normal",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "wrap": "pretty",
-            "text_color": "#E8590C",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 10,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "text_YLPk4p": {
-          "type": "text",
-          "name": "t:names.heading",
-          "settings": {
-            "text": "<h1>The drone you're allowed to fly into the wall.</h1>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h1",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "balance",
-            "text_color": "{{ settings.color_palette.background }}",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 10,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "text_subhead": {
-          "type": "text",
-          "name": "Subhead",
-          "settings": {
-            "text": "<p>A beginner drone for kids who crash everything: a real quadcopter inside a football-shaped cage.</p>",
-            "width": "100%",
-            "max_width": "narrow",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-body--family)",
-            "font_size": "1.125rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "text_color": "{{ settings.color_palette.background }}",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 10,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "button_H9gpTf": {
-          "type": "button",
-          "name": "t:names.button",
-          "settings": {
-            "label": "Shop the K26",
-            "link": "/products/kickflight-k26",
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 20,
+            "width": "custom",
+            "custom_width": 48,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
             "open_in_new_tab": false,
-            "style_class": "button-custom",
-            "custom_button_background": "#E8590C",
-            "custom_button_text": "#0B0B0B",
-            "custom_button_border": "#E8590C",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "custom",
-            "custom_width_mobile": 100
-          },
-          "blocks": {}
-        },
-        "text_007": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Crash-resistant cage&nbsp;&nbsp;·&nbsp;&nbsp;One-button take-off&nbsp;&nbsp;·&nbsp;&nbsp;4 spare propellers in the box</p>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-accent--family)",
-            "font_size": "0.75rem",
-            "line_height": "normal",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "wrap": "pretty",
-            "text_color": "{{ settings.color_palette.background }}",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
+            "placeholder": "",
             "padding-block-start": 0,
             "padding-block-end": 0,
-            "padding-inline-start": 10,
+            "padding-inline-start": 0,
             "padding-inline-end": 0
           },
-          "blocks": {},
-          "name": "Proof strip"
+          "blocks": {
+            "text_003": {
+              "type": "text",
+              "name": "Eyebrow",
+              "settings": {
+                "text": "<p>Flying soccer ball drone · Blue or red</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-accent--family)",
+                "font_size": "0.875rem",
+                "line_height": "normal",
+                "letter_spacing": "loose",
+                "case": "uppercase",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.background }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_YLPk4p": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<h1>The drone you’re allowed to fly into the wall.</h1>",
+                "width": "100%",
+                "max_width": "narrow",
+                "alignment": "left",
+                "type_preset": "h1",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "balance",
+                "text_color": "{{ settings.color_palette.background }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_subhead": {
+              "type": "text",
+              "name": "Subhead",
+              "settings": {
+                "text": "<p>A beginner drone for kids who crash everything: a real quadcopter inside a football-shaped cage.</p>",
+                "width": "100%",
+                "max_width": "narrow",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-body--family)",
+                "font_size": "1.125rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.background }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_H9gpTf": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Shop the K26",
+                "link": "/#buy-now",
+                "open_in_new_tab": false,
+                "style_class": "button-custom",
+                "custom_button_background": "{{ settings.color_palette.color1 }}",
+                "custom_button_text": "#0B0B0B",
+                "custom_button_border": "{{ settings.color_palette.color1 }}",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "custom",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
+            "text_007": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Crash-resistant cage&nbsp;&nbsp;·&nbsp;&nbsp;One-button take-off&nbsp;&nbsp;·&nbsp;&nbsp;4 spare propellers in the box</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-accent--family)",
+                "font_size": "0.875rem",
+                "line_height": "normal",
+                "letter_spacing": "loose",
+                "case": "uppercase",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.background }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {},
+              "name": "Proof strip"
+            }
+          },
+          "block_order": [
+            "text_003",
+            "text_YLPk4p",
+            "text_subhead",
+            "button_H9gpTf",
+            "text_007"
+          ]
         }
       },
       "block_order": [
-        "text_003",
-        "text_YLPk4p",
-        "text_subhead",
-        "button_H9gpTf",
-        "text_007"
+        "hero_copy"
       ],
-      "name": "Hero: upload K26 lifestyle photo (Media 1)",
+      "name": "Hero",
       "settings": {
         "media_type_1": "image",
         "media_type_2": "image",
         "stack_media_on_mobile": false,
-        "custom_mobile_media": false,
+        "custom_mobile_media": true,
         "media_type_1_mobile": "image",
         "media_type_2_mobile": "image",
         "link": "",
@@ -159,18 +204,20 @@
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "flex-end",
         "gap": 20,
-        "section_width": "full-width",
-        "section_height": "large",
+        "section_width": "page-width",
+        "section_height": "full-screen",
         "section_height_custom": 50,
-        "background_color": "#0B0B0B",
-        "toggle_overlay": true,
-        "overlay_color": "#0B0B0BCC",
+        "background_color": "#06200F",
+        "toggle_overlay": false,
+        "overlay_color": "#06200F99",
         "overlay_style": "gradient",
         "gradient_direction": "to top",
         "blurred_reflection": false,
         "reflection_opacity": 75,
-        "padding-block-start": 100,
-        "padding-block-end": 72
+        "padding-block-start": 40,
+        "padding-block-end": 64,
+        "image_1": "shopify://shop_images/kickflight-hero-pitch.jpg",
+        "image_1_mobile": "shopify://shop_images/kickflight-hero-pitch-mobile.jpg"
       }
     },
     "featured_k26": {
@@ -277,7 +324,7 @@
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -351,9 +398,18 @@
                     "width": "fit-content"
                   },
                   "blocks": {}
+                },
+                "buy_now_anchor": {
+                  "type": "custom-liquid",
+                  "name": "Buy now anchor",
+                  "settings": {
+                    "custom_liquid": "<span id=\"buy-now\" style=\"display: block; scroll-margin-top: calc(var(--header-height, 80px) + 24px);\"></span>"
+                  },
+                  "blocks": {}
                 }
               },
               "block_order": [
+                "buy_now_anchor",
                 "featured_eyebrow",
                 "featured_title",
                 "featured_price",
@@ -429,9 +485,9 @@
                   "static": true,
                   "settings": {
                     "style_class": "button-custom",
-                    "custom_button_background": "#E8590C",
+                    "custom_button_background": "{{ settings.color_palette.color1 }}",
                     "custom_button_text": "#0B0B0B",
-                    "custom_button_border": "#E8590C"
+                    "custom_button_border": "{{ settings.color_palette.color1 }}"
                   },
                   "blocks": {}
                 },
@@ -978,7 +1034,7 @@
         "background_color": "{{ settings.color_palette.color2 }}",
         "card_background": "{{ settings.color_palette.background }}",
         "card_border_color": "{{ settings.color_palette.color2 }}",
-        "star_color": "#E8590C",
+        "star_color": "{{ settings.color_palette.color1 }}",
         "corner_radius": 20,
         "padding-block-start": 80,
         "padding-block-end": 80,
@@ -999,7 +1055,8 @@
             "video_loop": true,
             "video_autoplay": false,
             "image_position": "cover",
-            "video_position": "cover"
+            "video_position": "cover",
+            "image": "shopify://shop_images/k26-goal-kids.jpg"
           },
           "blocks": {}
         },
@@ -1022,7 +1079,7 @@
                 "alignment": "left",
                 "type_preset": "custom",
                 "font": "var(--font-accent--family)",
-                "font_size": "0.75rem",
+                "font_size": "0.875rem",
                 "line_height": "normal",
                 "letter_spacing": "loose",
                 "case": "uppercase",
@@ -1203,7 +1260,7 @@
                         "alignment": "left",
                         "type_preset": "custom",
                         "font": "var(--font-accent--family)",
-                        "font_size": "0.75rem",
+                        "font_size": "0.875rem",
                         "line_height": "normal",
                         "letter_spacing": "loose",
                         "case": "uppercase",
@@ -1299,7 +1356,7 @@
                         "alignment": "left",
                         "type_preset": "custom",
                         "font": "var(--font-accent--family)",
-                        "font_size": "0.75rem",
+                        "font_size": "0.875rem",
                         "line_height": "normal",
                         "letter_spacing": "loose",
                         "case": "uppercase",
@@ -1395,7 +1452,7 @@
                         "alignment": "left",
                         "type_preset": "custom",
                         "font": "var(--font-accent--family)",
-                        "font_size": "0.75rem",
+                        "font_size": "0.875rem",
                         "line_height": "normal",
                         "letter_spacing": "loose",
                         "case": "uppercase",
@@ -1428,12 +1485,12 @@
               "type": "button",
               "settings": {
                 "label": "Pick blue or red",
-                "link": "/products/kickflight-k26",
+                "link": "/#buy-now",
                 "open_in_new_tab": false,
                 "style_class": "button-custom",
-                "custom_button_background": "#E8590C",
+                "custom_button_background": "{{ settings.color_palette.color1 }}",
                 "custom_button_text": "#0B0B0B",
-                "custom_button_border": "#E8590C",
+                "custom_button_border": "{{ settings.color_palette.color1 }}",
                 "link_text_color": "",
                 "width": "fit-content",
                 "custom_width": 100,
@@ -1452,11 +1509,11 @@
           ]
         }
       },
-      "name": "Cage story: upload crash/cage close-up (square)",
+      "name": "Story: the cage",
       "settings": {
         "media_position": "left",
         "media_width": "medium",
-        "media_height": "auto",
+        "media_height": "80svh",
         "section_width": "full-width",
         "extend_media": true,
         "background_color": "{{ settings.color_palette.background }}",
@@ -1517,7 +1574,7 @@
                 "alignment": "center",
                 "type_preset": "custom",
                 "font": "var(--font-accent--family)",
-                "font_size": "0.75rem",
+                "font_size": "0.875rem",
                 "line_height": "normal",
                 "letter_spacing": "loose",
                 "case": "uppercase",
@@ -1678,7 +1735,7 @@
                     "width": 32,
                     "link": "",
                     "open_in_new_tab": false,
-                    "icon_color": "#E8590C"
+                    "icon_color": "{{ settings.color_palette.color1 }}"
                   },
                   "blocks": {}
                 },
@@ -1787,7 +1844,7 @@
                     "width": 32,
                     "link": "",
                     "open_in_new_tab": false,
-                    "icon_color": "#E8590C"
+                    "icon_color": "{{ settings.color_palette.color1 }}"
                   },
                   "blocks": {}
                 },
@@ -1896,7 +1953,7 @@
                     "width": 32,
                     "link": "",
                     "open_in_new_tab": false,
-                    "icon_color": "#E8590C"
+                    "icon_color": "{{ settings.color_palette.color1 }}"
                   },
                   "blocks": {}
                 },
@@ -2005,7 +2062,7 @@
                     "width": 32,
                     "link": "",
                     "open_in_new_tab": false,
-                    "icon_color": "#E8590C"
+                    "icon_color": "{{ settings.color_palette.color1 }}"
                   },
                   "blocks": {}
                 },
@@ -2093,7 +2150,7 @@
         "section_width": "page-width",
         "section_height": "",
         "section_height_custom": 50,
-        "background_media": "none",
+        "background_media": "image",
         "background_color": "#1B7A3D",
         "video_position": "cover",
         "background_image_position": "cover",
@@ -2107,7 +2164,8 @@
         "border_color": "",
         "border_radius": 0,
         "padding-block-start": 100,
-        "padding-block-end": 100
+        "padding-block-end": 100,
+        "background_image": "shopify://shop_images/kickflight-lattice-green.jpg"
       }
     },
     "brand_trust": {
@@ -2160,7 +2218,7 @@
                 "width": 28,
                 "link": "",
                 "open_in_new_tab": false,
-                "icon_color": "#E8590C"
+                "icon_color": "{{ settings.color_palette.color1 }}"
               },
               "blocks": {}
             },
@@ -2237,7 +2295,7 @@
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -2312,7 +2370,7 @@
                 "width": 28,
                 "link": "",
                 "open_in_new_tab": false,
-                "icon_color": "#E8590C"
+                "icon_color": "{{ settings.color_palette.color1 }}"
               },
               "blocks": {}
             },
@@ -2389,7 +2447,7 @@
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -2464,7 +2522,7 @@
                 "width": 28,
                 "link": "",
                 "open_in_new_tab": false,
-                "icon_color": "#E8590C"
+                "icon_color": "{{ settings.color_palette.color1 }}"
               },
               "blocks": {}
             },
@@ -2510,7 +2568,7 @@
                 "text_038": {
                   "type": "text",
                   "settings": {
-                    "text": "<p><strong>Honest specs</strong></p>",
+                    "text": "<p><strong>Blue or red</strong></p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
@@ -2535,13 +2593,13 @@
                 "text_039": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Unverified maker figures are labelled as such</p>",
+                    "text": "<p>Easy to tell apart in the air</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -2616,7 +2674,7 @@
                 "width": 28,
                 "link": "",
                 "open_in_new_tab": false,
-                "icon_color": "#E8590C"
+                "icon_color": "{{ settings.color_palette.color1 }}"
               },
               "blocks": {}
             },
@@ -2693,7 +2751,7 @@
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -2768,7 +2826,7 @@
                 "width": 28,
                 "link": "",
                 "open_in_new_tab": false,
-                "icon_color": "#E8590C"
+                "icon_color": "{{ settings.color_palette.color1 }}"
               },
               "blocks": {}
             },
@@ -2845,7 +2903,7 @@
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -2921,7 +2979,7 @@
                 "width": 28,
                 "link": "",
                 "open_in_new_tab": false,
-                "icon_color": "#E8590C"
+                "icon_color": "{{ settings.color_palette.color1 }}"
               },
               "blocks": {}
             },
@@ -2998,7 +3056,7 @@
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -3074,7 +3132,7 @@
                 "width": 28,
                 "link": "",
                 "open_in_new_tab": false,
-                "icon_color": "#E8590C"
+                "icon_color": "{{ settings.color_palette.color1 }}"
               },
               "blocks": {}
             },
@@ -3151,7 +3209,7 @@
                     "alignment": "left",
                     "type_preset": "custom",
                     "font": "var(--font-accent--family)",
-                    "font_size": "0.75rem",
+                    "font_size": "0.875rem",
                     "line_height": "normal",
                     "letter_spacing": "loose",
                     "case": "uppercase",
@@ -3273,7 +3331,7 @@
                 "alignment": "left",
                 "type_preset": "custom",
                 "font": "var(--font-accent--family)",
-                "font_size": "0.75rem",
+                "font_size": "0.875rem",
                 "line_height": "normal",
                 "letter_spacing": "loose",
                 "case": "uppercase",
@@ -3417,7 +3475,8 @@
         "border_radius": 0,
         "padding-block-start": 100,
         "padding-block-end": 100
-      }
+      },
+      "disabled": true
     },
     "product_list_fa6P9H": {
       "type": "product-list",
@@ -3605,15 +3664,943 @@
         "padding-block-end": 48
       },
       "disabled": true
+    },
+    "marquee": {
+      "type": "marquee",
+      "blocks": {
+        "text_01p": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Crash-resistant cage</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "uppercase",
+            "wrap": "nowrap",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "icon_01q": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 22,
+            "link": "",
+            "open_in_new_tab": false,
+            "icon_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "text_JjwipH": {
+          "type": "text",
+          "settings": {
+            "text": "<p>One-button take-off</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "uppercase",
+            "wrap": "nowrap",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "icon_d7jcdf": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 22,
+            "link": "",
+            "open_in_new_tab": false,
+            "icon_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "text_01r": {
+          "type": "text",
+          "settings": {
+            "text": "<p>360° rolls</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "uppercase",
+            "wrap": "nowrap",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "icon_01s": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 22,
+            "link": "",
+            "open_in_new_tab": false,
+            "icon_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "text_01x": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Toss to launch</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "uppercase",
+            "wrap": "nowrap",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "icon_01u": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 22,
+            "link": "",
+            "open_in_new_tab": false,
+            "icon_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "text_01v": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Altitude hold</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "uppercase",
+            "wrap": "nowrap",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "icon_01w": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 22,
+            "link": "",
+            "open_in_new_tab": false,
+            "icon_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "text_01t": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Four spare propellers</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "uppercase",
+            "wrap": "nowrap",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "icon_01y": {
+          "type": "icon",
+          "settings": {
+            "icon": "star",
+            "width": 22,
+            "link": "",
+            "open_in_new_tab": false,
+            "icon_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_01p",
+        "icon_01q",
+        "text_JjwipH",
+        "icon_d7jcdf",
+        "text_01r",
+        "icon_01s",
+        "text_01x",
+        "icon_01u",
+        "text_01v",
+        "icon_01w",
+        "text_01t",
+        "icon_01y"
+      ],
+      "name": "Marquee: K26 facts",
+      "settings": {
+        "movement_direction": "normal",
+        "background_color": "{{ settings.color_palette.color1 }}",
+        "padding-block-start": 18,
+        "padding-block-end": 18,
+        "gap_between_elements": 32
+      }
+    },
+    "pair_story": {
+      "type": "media-with-content",
+      "blocks": {
+        "media": {
+          "type": "_media-without-appearance",
+          "static": true,
+          "settings": {
+            "media_type": "image",
+            "link": "",
+            "video_loop": true,
+            "video_autoplay": false,
+            "image_position": "cover",
+            "video_position": "cover",
+            "image": "shopify://shop_images/k26-kids-course.jpg"
+          },
+          "blocks": {}
+        },
+        "content": {
+          "type": "_content-without-appearance",
+          "static": true,
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 24
+          },
+          "blocks": {
+            "text_00l_pair": {
+              "type": "text",
+              "name": "Eyebrow",
+              "settings": {
+                "text": "<p>Better with two</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-accent--family)",
+                "font_size": "0.875rem",
+                "line_height": "normal",
+                "letter_spacing": "loose",
+                "case": "uppercase",
+                "wrap": "pretty",
+                "text_color": "#1B7A3D",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_00m_pair": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<h2>One blue. One red. Race you.</h2>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "balance",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_00n_pair": {
+              "type": "text",
+              "settings": {
+                "text": "<p>The remotes run on 2.4 GHz, so two K26s can fly side by side. Set up some hoops, pick a colour each and settle it in the garden.</p>",
+                "width": "100%",
+                "max_width": "narrow",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_00p_pair": {
+              "type": "button",
+              "settings": {
+                "label": "Choose your colour",
+                "link": "/#buy-now",
+                "open_in_new_tab": false,
+                "style_class": "button-custom",
+                "custom_button_background": "{{ settings.color_palette.color1 }}",
+                "custom_button_text": "#0B0B0B",
+                "custom_button_border": "{{ settings.color_palette.color1 }}",
+                "link_text_color": "",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_00l_pair",
+            "text_00m_pair",
+            "text_00n_pair",
+            "button_00p_pair"
+          ]
+        }
+      },
+      "name": "Story: two pilots",
+      "settings": {
+        "media_position": "right",
+        "media_width": "medium",
+        "media_height": "80svh",
+        "section_width": "full-width",
+        "extend_media": true,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "how_it_works": {
+      "type": "section",
+      "name": "How it works",
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 56,
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "padding-block-start": 100,
+        "padding-block-end": 100
+      },
+      "blocks": {
+        "group_055": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 12,
+            "horizontal_alignment_flex_direction_column": "center"
+          },
+          "blocks": {
+            "text_04r": {
+              "type": "text",
+              "settings": {
+                "text": "<p>How it works</p>",
+                "width": "100%",
+                "type_preset": "custom",
+                "font": "var(--font-accent--family)",
+                "font_size": "0.875rem",
+                "letter_spacing": "loose",
+                "case": "uppercase",
+                "alignment": "center"
+              },
+              "blocks": {}
+            },
+            "text_04s": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Out of the box and flying in three steps</h2>",
+                "width": "100%",
+                "type_preset": "h2",
+                "alignment": "center",
+                "wrap": "balance"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_04r",
+            "text_04s"
+          ]
+        },
+        "group_056": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "gap": 16
+          },
+          "blocks": {
+            "group_052": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "width": "fill",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "padding-block-start": 32,
+                "padding-block-end": 32,
+                "padding-inline-start": 28,
+                "padding-inline-end": 28
+              },
+              "blocks": {
+                "text_04t": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>01</p>",
+                    "width": "100%",
+                    "type_preset": "custom",
+                    "font": "var(--font-accent--family)",
+                    "font_size": "0.875rem",
+                    "letter_spacing": "loose",
+                    "case": "uppercase",
+                    "alignment": "left"
+                  },
+                  "blocks": {}
+                },
+                "text_04u": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Charge</h3>",
+                    "width": "100%",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "text_04v": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Clip the battery out and charge it over USB with the cable in the box.</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_04t",
+                "text_04u",
+                "text_04v"
+              ]
+            },
+            "group_053": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "width": "fill",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "padding-block-start": 32,
+                "padding-block-end": 32,
+                "padding-inline-start": 28,
+                "padding-inline-end": 28
+              },
+              "blocks": {
+                "text_04w": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>02</p>",
+                    "width": "100%",
+                    "type_preset": "custom",
+                    "font": "var(--font-accent--family)",
+                    "font_size": "0.875rem",
+                    "letter_spacing": "loose",
+                    "case": "uppercase",
+                    "alignment": "left"
+                  },
+                  "blocks": {}
+                },
+                "text_04x": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Launch</h3>",
+                    "width": "100%",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "text_04y": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Switch on the drone and remote, then press take-off or toss it from your hand.</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_04w",
+                "text_04x",
+                "text_04y"
+              ]
+            },
+            "group_054": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "width": "fill",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border_radius": 20,
+                "padding-block-start": 32,
+                "padding-block-end": 32,
+                "padding-inline-start": 28,
+                "padding-inline-end": 28
+              },
+              "blocks": {
+                "text_04z": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>03</p>",
+                    "width": "100%",
+                    "type_preset": "custom",
+                    "font": "var(--font-accent--family)",
+                    "font_size": "0.875rem",
+                    "letter_spacing": "loose",
+                    "case": "uppercase",
+                    "alignment": "left"
+                  },
+                  "blocks": {}
+                },
+                "text_050": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Fly</h3>",
+                    "width": "100%",
+                    "type_preset": "h4"
+                  },
+                  "blocks": {}
+                },
+                "text_051": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Altitude hold keeps the height steady while you steer. One button brings it down.</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_04z",
+                "text_050",
+                "text_051"
+              ]
+            }
+          },
+          "block_order": [
+            "group_052",
+            "group_053",
+            "group_054"
+          ]
+        }
+      },
+      "block_order": [
+        "group_055",
+        "group_056"
+      ]
+    },
+    "faq": {
+      "type": "section",
+      "name": "FAQ",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "flex-start",
+        "gap": 48,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 100,
+        "padding-block-end": 100
+      },
+      "blocks": {
+        "faq_anchor": {
+          "type": "custom-liquid",
+          "name": "FAQ anchor",
+          "settings": {
+            "custom_liquid": "<span id=\"faq\" style=\"display: block; scroll-margin-top: calc(var(--header-height, 80px) + 24px);\"></span>"
+          },
+          "blocks": {}
+        },
+        "group_06s": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 16,
+            "width": "custom",
+            "custom_width": 35,
+            "width_mobile": "fill"
+          },
+          "blocks": {
+            "text_06c": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Questions</p>",
+                "width": "100%",
+                "type_preset": "custom",
+                "font": "var(--font-accent--family)",
+                "font_size": "0.875rem",
+                "letter_spacing": "loose",
+                "case": "uppercase",
+                "alignment": "left"
+              },
+              "blocks": {}
+            },
+            "text_06d": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>What parents ask before buying</h2>",
+                "width": "100%",
+                "type_preset": "h2"
+              },
+              "blocks": {}
+            },
+            "text_06e": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Can’t find your answer? Send us a message.</p>",
+                "width": "100%",
+                "type_preset": "rte",
+                "max_width": "none"
+              },
+              "blocks": {}
+            },
+            "button_06f": {
+              "type": "button",
+              "settings": {
+                "label": "Contact us",
+                "link": "/pages/contact",
+                "style_class": "button-secondary"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_06c",
+            "text_06d",
+            "text_06e",
+            "button_06f"
+          ]
+        },
+        "accordion_06t": {
+          "type": "accordion",
+          "settings": {
+            "icon": "plus",
+            "divider_color": "{{ settings.color_palette.foreground }}",
+            "type_preset": "h5"
+          },
+          "blocks": {
+            "accordion_row_pdp_age": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "What age is it suitable for?"
+              },
+              "blocks": {
+                "text_pdp_age": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[JAMES TO SUPPLY: verified age rating from the CE/UKCA documentation]</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_age"
+              ],
+              "disabled": true
+            },
+            "accordion_row_pdp_crash": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "What happens if it crashes?",
+                "open_by_default": true
+              },
+              "blocks": {
+                "text_pdp_crash": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>The propellers sit inside a 12.5 cm football-shaped cage, so walls, fences and the ground hit the cage instead of the props. Four spare propellers come in the box in case one gets bent.</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_crash"
+              ]
+            },
+            "accordion_row_pdp_hard": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Is it hard to fly?"
+              },
+              "blocks": {
+                "text_pdp_hard": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>No. One button takes off and one lands, and altitude hold keeps it at a steady height, so a beginner only has to steer. You can also start a flight by tossing it from your hand.</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_hard"
+              ]
+            },
+            "accordion_row_pdp_box": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "What’s in the box?"
+              },
+              "blocks": {
+                "text_pdp_box": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<ul><li>1 × KickFlight K26 cage drone (blue or red)</li><li>1 × 2.4 GHz gamepad remote</li><li>1 × Clip-in rechargeable battery</li><li>1 × USB charging cable</li><li>4 × Spare propellers</li><li>1 × Instruction manual (in German)</li></ul>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_box"
+              ]
+            },
+            "accordion_row_pdp_flight": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "How long does a flight last?"
+              },
+              "blocks": {
+                "text_pdp_flight": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>The manufacturer states up to 30 minutes of flight time.</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_flight"
+              ],
+              "disabled": true
+            },
+            "accordion_row_pdp_remote": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "What batteries does the remote need?"
+              },
+              "blocks": {
+                "text_pdp_remote": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[JAMES TO SUPPLY: remote battery type and count, and whether they are included]</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_remote"
+              ],
+              "disabled": true
+            },
+            "accordion_row_pdp_indoors": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Can it fly indoors?"
+              },
+              "blocks": {
+                "text_pdp_indoors": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[JAMES TO SUPPLY: confirmed indoor/outdoor guidance and minimum room size]</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_indoors"
+              ],
+              "disabled": true
+            },
+            "accordion_row_pdp_two": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Can two fly at the same time?"
+              },
+              "blocks": {
+                "text_pdp_two": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Yes. The remote runs on 2.4 GHz, so two K26s can fly side by side. Pick one blue and one red and you can tell them apart in the air.</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_two"
+              ]
+            },
+            "accordion_row_pdp_arrive": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "When will my order arrive?"
+              },
+              "blocks": {
+                "text_pdp_arrive": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>[JAMES TO SUPPLY: dispatch window and typical UK delivery time]</p>",
+                    "width": "100%",
+                    "type_preset": "rte",
+                    "max_width": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_pdp_arrive"
+              ],
+              "disabled": true
+            }
+          },
+          "block_order": [
+            "accordion_row_pdp_age",
+            "accordion_row_pdp_crash",
+            "accordion_row_pdp_hard",
+            "accordion_row_pdp_box",
+            "accordion_row_pdp_flight",
+            "accordion_row_pdp_remote",
+            "accordion_row_pdp_indoors",
+            "accordion_row_pdp_two",
+            "accordion_row_pdp_arrive"
+          ]
+        }
+      },
+      "block_order": [
+        "faq_anchor",
+        "group_06s",
+        "accordion_06t"
+      ]
     }
   },
   "order": [
     "hero_jVaWmY",
+    "marquee",
     "featured_k26",
     "reviews",
-    "cage_story",
     "features",
+    "cage_story",
+    "how_it_works",
+    "pair_story",
     "brand_trust",
+    "faq",
     "faq_link",
     "product_list_fa6P9H"
   ]
