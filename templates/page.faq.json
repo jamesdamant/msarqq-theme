@@ -910,7 +910,7 @@
             "shop_button": {
               "type": "button",
               "settings": {
-                "label": "Shop the K26",
+                "label": "Product",
                 "link": "/products/kickflight-k26",
                 "style_class": "button"
               },

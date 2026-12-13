@@ -134,7 +134,7 @@
               "type": "button",
               "name": "t:names.button",
               "settings": {
-                "label": "Shop the K26",
+                "label": "Product",
                 "link": "/#buy-now",
                 "open_in_new_tab": false,
                 "style_class": "button-custom",
