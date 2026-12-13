@@ -60,6 +60,9 @@
                 </a>
               </li>
             {% endfor %}
+            <li>
+              <a href="/products/kickflight-k26" class="menu-list__item">Product</a>
+            </li>
           </ul>
         </div>
       </div>
@@ -171,6 +174,21 @@
           {%- endif -%}
         </li>
       {% endfor %}
+      <li
+        class="menu-list__list-item"
+        on:blur="/deactivate"
+        on:pointerenter="/activate"
+        on:pointerleave="/deactivate"
+      >
+        <a
+          href="/products/kickflight-k26"
+          data-skip-node-update="true"
+          class="menu-list__link"
+          ref="menuitem"
+        >
+          <span class="menu-list__link-title">Product</span>
+        </a>
+      </li>
       <li
         class="menu-list__list-item"
         slot="more"
