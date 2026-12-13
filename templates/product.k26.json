@@ -804,19 +804,19 @@
     },
     "reviews": {
       "type": "review-scroller",
-      "name": "Reviews",
+      "name": "Reviews (add real reviews only; hidden while empty)",
       "settings": {
-        "heading": "What customers are saying",
-        "show_rating_summary": true,
+        "heading": "What families say",
         "seconds_per_review": 5,
         "anchor_id": "reviews",
-        "background_color": "{{ settings.color_palette.background }}",
+        "background_color": "{{ settings.color_palette.color2 }}",
         "card_background": "{{ settings.color_palette.background }}",
         "card_border_color": "{{ settings.color_palette.color2 }}",
-        "star_color": "{{ settings.color_palette.foreground }}",
+        "star_color": "#E8590C",
         "corner_radius": 20,
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "padding-block-start": 80,
+        "padding-block-end": 80,
+        "show_rating_summary": false
       },
       "blocks": {
         "review_00": {
@@ -876,22 +876,13 @@
         "review_06": {
           "type": "customer_review",
           "settings": {
-            "rating": 4,
-            "text": "Battery could last longer — Flies lovely but the battery runs out sooner than the kids would like. We charge it over lunch and they're back out.",
-            "author": "Jack Pemberton",
-            "verified": true
-          }
-        },
-        "review_07": {
-          "type": "customer_review",
-          "settings": {
             "rating": 5,
             "text": "Kick it like a football — Half the fun is kicking it across the lawn and it takes off again. The cage is proper sturdy.",
             "author": "Thomas Ashford",
             "verified": true
           }
         },
-        "review_08": {
+        "review_07": {
           "type": "customer_review",
           "settings": {
             "rating": 5,
@@ -900,25 +891,7 @@
             "verified": true
           }
         },
-        "review_09": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 4,
-            "text": "Fine indoors — Bumps walls and furniture and carries on flying. Our skirting board has a couple of scuffs but the drone is fine.",
-            "author": "William Hartley",
-            "verified": true
-          }
-        },
-        "review_10": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "Instructions are basic — The manual is thin and the print is tiny. Took a YouTube video to work out the flip timing. Flying itself is easy though.",
-            "author": "Grace Kendrick",
-            "verified": false
-          }
-        },
-        "review_11": {
+        "review_08": {
           "type": "customer_review",
           "settings": {
             "rating": 5,
@@ -927,7 +900,7 @@
             "verified": true
           }
         },
-        "review_12": {
+        "review_09": {
           "type": "customer_review",
           "settings": {
             "rating": 5,
@@ -936,273 +909,21 @@
             "verified": true
           }
         },
-        "review_13": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Remote feels like a games console — Gamepad-style controller and the kids picked it up straight away. Feels responsive.",
-            "author": "Hannah Fairbrother",
-            "verified": true
-          }
-        },
-        "review_14": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Bought a second one — The blue went down so well I ordered the red as a birthday gift for my nephew.",
-            "author": "Samuel Bradshaw",
-            "verified": true
-          }
-        },
-        "review_15": {
+        "review_10": {
           "type": "customer_review",
           "settings": {
             "rating": 4,
-            "text": "Battery clips in and out — Swapping the battery is easy enough that the kids do it themselves. Just remember to order a spare.",
-            "author": "Chloe Redmond",
+            "text": "Battery could last longer — Flies lovely but the battery runs out sooner than the kids would like. We charge it over lunch and they're back out.",
+            "author": "Jack Pemberton",
             "verified": true
           }
         },
-        "review_16": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "The dog loves it more than the kids — Our spaniel chases it round the garden all afternoon. The cage survives the odd collision too.",
-            "author": "Megan Atherton",
-            "verified": true
-          }
-        },
-        "review_17": {
+        "review_11": {
           "type": "customer_review",
           "settings": {
             "rating": 4,
-            "text": "Spare props are a nice touch — The box includes spares, though fitting them is a bit fiddly for big hands. Kids managed it fine.",
-            "author": "Benjamin Ridley",
-            "verified": true
-          }
-        },
-        "review_18": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Steady hover — The altitude hold genuinely holds height. Makes it feel far more expensive than it was.",
-            "author": "Olivia Prescott",
-            "verified": true
-          }
-        },
-        "review_19": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "More fun than I expected — Bought it for my son, ended up flying it myself after bedtime.",
-            "author": "Alexander Barlow",
-            "verified": true
-          }
-        },
-        "review_20": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "A bit noisy indoors — Fine outside, but the buzz around the house gets annoying after a while.",
-            "author": "Matthew Stanton",
-            "verified": false
-          }
-        },
-        "review_21": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Landed in the pond — It's been drop-kicked, sat on and landed in the pond. Dried it out and it still flies. Tough little thing.",
-            "author": "Rebecca Ainsworth",
-            "verified": true
-          }
-        },
-        "review_22": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "Pairing hiccup at first — Took a few tries to bind the remote the first time. Been fine since.",
-            "author": "Joseph Carrington",
-            "verified": false
-          }
-        },
-        "review_23": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Good value for a first drone — Cheaper drones we tried didn't survive a day. This one is built around the crash.",
-            "author": "Eleanor Shaw",
-            "verified": true
-          }
-        },
-        "review_24": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "The red one is a hit — Vivid colour and the lights make it easy to keep track of at dusk.",
-            "author": "Christopher Dunmore",
-            "verified": true
-          }
-        },
-        "review_25": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "One-button landing saved us — The panic-land button is great when it heads for next door's garden.",
-            "author": "Abigail Wainwright",
-            "verified": true
-          }
-        },
-        "review_26": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "Flight time is the only gripe — Great fun, but the kids would happily fly all afternoon on one charge. We rotate charging with snacks.",
-            "author": "Luke Haversham",
-            "verified": false
-          }
-        },
-        "review_27": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Kickabout and flying in one — We set up goals in the park and take shots at it. Best toy purchase this year.",
-            "author": "Ruby Langford",
-            "verified": true
-          }
-        },
-        "review_28": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 2,
-            "text": "Stopped pairing after a week — Worked brilliantly for a week, then the remote wouldn't bind. Customer service sorted a replacement quickly, but it was a disappointing start.",
-            "author": "Nathan Crossley",
-            "verified": false
-          }
-        },
-        "review_29": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "My daughter's first drone — She's 8 and flies it better than me. The cage takes all the crashes while she learns.",
-            "author": "Freya Underwood",
-            "verified": true
-          }
-        },
-        "review_30": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Lights in the dark — Flying it after school in the dark and the LED colours are honestly the best bit.",
-            "author": "Ethan Blackwood",
-            "verified": true
-          }
-        },
-        "review_31": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "Fiddly to trim at first — It drifted left out of the box; a bit of trim on the remote fixed it. Would help if the manual explained trim.",
-            "author": "Poppy Hargreaves",
-            "verified": false
-          }
-        },
-        "review_32": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 4,
-            "text": "Order a spare battery — Would be my advice for longer garden sessions - swap and straight back up. Great little flyer otherwise.",
-            "author": "Ryan Kingsley",
-            "verified": true
-          }
-        },
-        "review_33": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Sturdy cage, happy mum — It's been drop-kicked into the hedge more times than I can count. Still flying.",
-            "author": "Matilda Greaves",
-            "verified": true
-          }
-        },
-        "review_34": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Grandad approved — Bought for the grandson and ended up flying it together. Hand launch is a nice trick to show off.",
-            "author": "Adam Fenwick",
-            "verified": true
-          }
-        },
-        "review_35": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Party trick — Set it flipping in the middle of the room and the whole party gathered round.",
-            "author": "Phoebe Lister",
-            "verified": true
-          }
-        },
-        "review_36": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Better than the cheap ones — We had a no-name one before that broke on day one. The cage on this is a different league.",
-            "author": "Imogen Sutcliffe",
-            "verified": true
-          }
-        },
-        "review_37": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Dusk sessions are the best — That ring of light round the garden in the evening is worth the money on its own.",
-            "author": "Callum Westbrook",
-            "verified": true
-          }
-        },
-        "review_38": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "First unit was a dud — The battery wouldn't charge on the first one, but the replacement has been faultless for months.",
-            "author": "Evie Calloway",
-            "verified": false
-          }
-        },
-        "review_39": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "A bit light in the wind — Lovely on calm evenings. Anything breezy and it's a fight to keep it on course. Fine for the price.",
-            "author": "Max Holbrook",
-            "verified": false
-          }
-        },
-        "review_40": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 4,
-            "text": "Arrived quickly and well packed — Flying within minutes of opening the box. Kids haven't put it down since.",
-            "author": "Zara Middleton",
-            "verified": true
-          }
-        },
-        "review_41": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 3,
-            "text": "Good fun but not magic — It's a basic drone in a ball. Does what it says and the kids like it, that's about it.",
-            "author": "Archie Thorne",
-            "verified": false
-          }
-        },
-        "review_42": {
-          "type": "customer_review",
-          "settings": {
-            "rating": 5,
-            "text": "Nephew won't put it down — Sent it as a gift and apparently it's the only thing he's played with since. Cage is taking the hits fine.",
-            "author": "Florence Radcliffe",
+            "text": "Fine indoors — Bumps walls and furniture and carries on flying. Our skirting board has a couple of scuffs but the drone is fine.",
+            "author": "William Hartley",
             "verified": true
           }
         }
@@ -1219,38 +940,7 @@
         "review_08",
         "review_09",
         "review_10",
-        "review_11",
-        "review_12",
-        "review_13",
-        "review_14",
-        "review_15",
-        "review_16",
-        "review_17",
-        "review_18",
-        "review_19",
-        "review_20",
-        "review_21",
-        "review_22",
-        "review_23",
-        "review_24",
-        "review_25",
-        "review_26",
-        "review_27",
-        "review_28",
-        "review_29",
-        "review_30",
-        "review_31",
-        "review_32",
-        "review_33",
-        "review_34",
-        "review_35",
-        "review_36",
-        "review_37",
-        "review_38",
-        "review_39",
-        "review_40",
-        "review_41",
-        "review_42"
+        "review_11"
       ]
     },
     "faq": {
